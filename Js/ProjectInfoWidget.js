@@ -40,7 +40,7 @@ const imagesToShow = {
         "/Assets/Images/PortfolioWorks/CS410/RadioStation/RadioStation8.png",
         "/Assets/Images/PortfolioWorks/CS410/RadioStation/RadioStation9.png",
         "/Assets/Images/PortfolioWorks/CS410/RadioStation/RadioStation10.png",
-        "/Assets/Images/PortfolioWorks/CS410/RadioStation/RadioStation11.png"],
+        "/Assets/Images/PortfolioWorks/CS410/RadioStation/RadioStation7.png"],
     Scrambl: [
         "/Assets/Images/PortfolioWorks/PersonalProjects/Scrambl/ScrapingResults.png",
         "/Assets/Images/PortfolioWorks/PersonalProjects/Scrambl/SiteUI.png"],
