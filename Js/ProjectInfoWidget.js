@@ -29,6 +29,18 @@ let previousImage;
 let nextImage;
 let index = 0;
 const imagesToShow = {
+    RadioStation: [
+        "/Assets/Images/PortfolioWorks/CS410/RadioStation/RadioStation1.png",
+        "/Assets/Images/PortfolioWorks/CS410/RadioStation/RadioStation2.png",
+        "/Assets/Images/PortfolioWorks/CS410/RadioStation/RadioStation3.png",
+        "/Assets/Images/PortfolioWorks/CS410/RadioStation/RadioStation4.png",
+        "/Assets/Images/PortfolioWorks/CS410/RadioStation/RadioStation5.png",
+        "/Assets/Images/PortfolioWorks/CS410/RadioStation/RadioStation6.png",
+        "/Assets/Images/PortfolioWorks/CS410/RadioStation/RadioStation7.png",
+        "/Assets/Images/PortfolioWorks/CS410/RadioStation/RadioStation8.png",
+        "/Assets/Images/PortfolioWorks/CS410/RadioStation/RadioStation9.png",
+        "/Assets/Images/PortfolioWorks/CS410/RadioStation/RadioStation10.png",
+        "/Assets/Images/PortfolioWorks/CS410/RadioStation/RadioStation11.png"],
     Scrambl: [
         "/Assets/Images/PortfolioWorks/PersonalProjects/Scrambl/ScrapingResults.png",
         "/Assets/Images/PortfolioWorks/PersonalProjects/Scrambl/SiteUI.png"],
@@ -141,6 +153,9 @@ function setImageScrollingVars() {
 }
 
 function getCorrectPhotoArray() {
+    if(projectImage.dataset.project === "RadioStation") {
+        return imagesToShow.RadioStation;
+    }
     if(projectImage.dataset.project === "Scrambl") {
         return imagesToShow.Scrambl;
     }

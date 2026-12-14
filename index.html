@@ -42,15 +42,24 @@
                 </select>
             </div>
             <div id="cTypeBox" style="display: none">
-                <label id="labelClassSortBy">Class: </label>
+                <label for="classSortBy" id="labelClassSortBy">Class: </label>
                 <select id="classSortBy">
                     <option>All</option>
                     <option>CS-257</option>
+                    <option>CS-410</option>
                     <option>High School</option>
                 </select>
             </div>
         </div>
         <div id="projectsContainer">
+            <div class="projectEntry" id=RadioStation" data-index="13">
+                <div class="projectEntrySpacer">
+                    <img src="/Assets/Images/PortfolioWorks/CS410/RadioStation/RadioStation1.png" loading="lazy"
+                         alt="Photograph of the site's main page">
+                    <h4>Radio Station Application</h4>
+                    <footer class="projectEntryFooter" data-classname="CS-410">Classwork</footer>
+                </div>
+            </div>
             <div class="projectEntry" id=Scrambl" data-index="0">
                 <div class="projectEntrySpacer">
                     <img src="/Assets/Images/PortfolioWorks/PersonalProjects/Scrambl/SiteUI.png" loading="lazy"
@@ -58,7 +67,7 @@
                     <h4>Scrambl: Scraping Prevention</h4>
                     <footer class="projectEntryFooter">Personal Project</footer>
                 </div>
-                </div>
+            </div>
             <div class="projectEntry" id=HttpServer" data-index="1">
                 <div class="projectEntrySpacer">
                     <img src="/Assets/Images/PortfolioWorks/PersonalProjects/HTTPServer/MainMethod.png" loading="lazy"
@@ -272,35 +281,62 @@
             <p>Email</p></a>
     </footer>
 
-
-        <div class="ProjectFullScreenWidget" id="ProjectWidget0">
-            <div class="projectNameBox centerContent">
-                <h2 id="projectTitle0">Scrambl: Scraping Prevention</h2>
+    <div class="ProjectFullScreenWidget" id="ProjectWidget13">
+        <div class="projectNameBox centerContent">
+            <h2 id="projectTitle13">WSBU: Radio Station</h2>
+        </div>
+        <div class="projectContent">
+            <div class="projectDesc">
+                <h4 class="projectClassPersonalLabel">Classwork: Software Engineering</h4>
+                <p class="descText">This project was developed for my Software Engineering course</p>
+                <p class="descText">This software is a full stack audio streaming application, utilizing a Spring Boot backend and a React frontend. This project included audio processing and retrieval, user authentication and authorization, permission modification, content moderation, account modification, commenting, liking, and reading show data and DJ profiles.</p>
+                <p class="descText">Learn more about this project on <a class="projectInTextLink" target="_blank" href="https://github.com/Ridawg4/the-buzz">Github</a></p>
             </div>
-            <div class="projectContent">
-                <div class="projectDesc">
-                    <h4 class="projectClassPersonalLabel">Personal Project</h4>
-                    <p class="descText">This project was developed for the UBHacking 2026 Hackathon</p>
-                    <p class="descText">This software was created to prevent AI Agents from scraping data from websites by obfuscating the data with a reversible mapping with a modified font. This approach allows for websites to obscure its data without impacting end users usage of the site. This, combined with other methods to prevent AI Agent scraping provides a solid defense against data theft.</p>
-                    <p class="descText">Learn more about this project on <a class="projectInTextLink" target="_blank" href="https://github.com/CalebLanphere/UB-Hacking-2026-Project">Github</a></p>
+            <div class="projectImageDiv">
+                <img data-project="RadioStation" id="projectImage13" src="/Assets/Images/PortfolioWorks/CS410/RadioStation/RadioStation1.png">
+                <div class="imgButtons">
+                    <button class="photoBarButtonLeft" id="previousImage13"><</button>
+                    <button class="photoBarButtonRight" id="nextImage13">></button>
                 </div>
-                <div class="projectImageDiv">
-                    <img data-project="Scrambl" id="projectImage0" src="/Assets/Images/PortfolioWorks/PersonalProjects/Scrambl/SiteUI.png">
-                    <div class="imgButtons">
-                        <button class="photoBarButtonLeft" id="previousImage0"><</button>
-                        <button class="photoBarButtonRight" id="nextImage0">></button>
-                    </div>
-                </div>
-            </div>
-            <div class="projectData">
-                <p>Started: Nov. 7th, 2026</p>
-                <p>Status: Completed Nov. 8th, 2026</p>
-                <a class="projectLink" target="_blank" href="https://github.com/CalebLanphere/UB-Hacking-2026-Project">Access To Project</a>
-            </div>
-            <div class="projectExitButton centerContent">
-                <button class="exitProject" id="closeProject0">Close Project</button>
             </div>
         </div>
+        <div class="projectData">
+            <p>Started: Sept. 7th, 2026</p>
+            <p>Status: Completed Dec. 9th, 2026</p>
+            <a class="projectLink" target="_blank" href=https://github.com/Ridawg4/the-buzz">Access To Project</a>
+        </div>
+        <div class="projectExitButton centerContent">
+            <button class="exitProject" id="closeProject13">Close Project</button>
+        </div>
+    </div>
+    <div class="ProjectFullScreenWidget" id="ProjectWidget0">
+        <div class="projectNameBox centerContent">
+            <h2 id="projectTitle0">Scrambl: Scraping Prevention</h2>
+        </div>
+        <div class="projectContent">
+            <div class="projectDesc">
+                <h4 class="projectClassPersonalLabel">Personal Project</h4>
+                <p class="descText">This project was developed for the UBHacking 2026 Hackathon</p>
+                <p class="descText">This software was created to prevent AI Agents from scraping data from websites by obfuscating the data with a reversible mapping with a modified font. This approach allows for websites to obscure its data without impacting end users usage of the site. This, combined with other methods to prevent AI Agent scraping provides a solid defense against data theft.</p>
+                <p class="descText">Learn more about this project on <a class="projectInTextLink" target="_blank" href="https://github.com/CalebLanphere/UB-Hacking-2026-Project">Github</a></p>
+            </div>
+            <div class="projectImageDiv">
+                <img data-project="Scrambl" id="projectImage0" src="/Assets/Images/PortfolioWorks/PersonalProjects/Scrambl/SiteUI.png">
+                <div class="imgButtons">
+                    <button class="photoBarButtonLeft" id="previousImage0"><</button>
+                    <button class="photoBarButtonRight" id="nextImage0">></button>
+                </div>
+            </div>
+        </div>
+        <div class="projectData">
+            <p>Started: Nov. 7th, 2026</p>
+            <p>Status: Completed Nov. 8th, 2026</p>
+            <a class="projectLink" target="_blank" href="https://github.com/CalebLanphere/UB-Hacking-2026-Project">Access To Project</a>
+        </div>
+        <div class="projectExitButton centerContent">
+            <button class="exitProject" id="closeProject0">Close Project</button>
+        </div>
+    </div>
     <div class="ProjectFullScreenWidget" id="ProjectWidget1">
         <div class="projectNameBox centerContent">
             <h2 id="projectTitle1">HTTP(s) Web Server</h2>
